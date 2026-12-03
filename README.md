@@ -282,7 +282,7 @@ See the [LICENSE](LICENSE) file for more information.
 
 ### ⚡ Admin Panel
 
-**Developed with Python**
+**Developed with [AmirXplus](https://github.com/AmirXplus)**
 
 [GitHub Repository](https://github.com/AmirXplus/Admin-Panel)
 
