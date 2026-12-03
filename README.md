@@ -16,7 +16,7 @@ A Python-powered Telegram bot for managing users, subscriptions, sellers, resell
 
 <br>
 
-[English](#english) • [فارسی](#فارسی)
+[🇬🇧 English](#english) • [🇮🇷 فارسی](#فارسی)
 
 </div>
 
@@ -132,7 +132,7 @@ The system implements role-based access control, providing dedicated management 
 
 **4. Start the bot**
 
-    python bot_tele.py
+    python bot.py
 
 ## 🔒 Security
 
@@ -260,7 +260,7 @@ See the [LICENSE](LICENSE) file for more information.
 
 **۴. اجرای ربات**
 
-    python bot_tele.py
+    python bot.py
 
 ## 🔒 نکات امنیتی
 
