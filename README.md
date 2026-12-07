@@ -97,7 +97,7 @@ The system implements role-based access control, providing dedicated management 
 
     Admin-Panel/
     │
-    ├── bot_tele.py
+    ├── bot.py
     ├── README.md
     ├── LICENSE
     └── .gitignore
@@ -225,7 +225,7 @@ See the [LICENSE](LICENSE) file for more information.
 
     Admin-Panel/
     │
-    ├── bot_tele.py
+    ├── bot.py
     ├── README.md
     ├── LICENSE
     └── .gitignore
